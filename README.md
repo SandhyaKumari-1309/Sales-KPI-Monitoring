@@ -1,1 +1,1 @@
-# Sales-KPI-Monitoring-
+Developed a Power BI dashboard to analyze sales, profit, costs, and profitability across products, regions, and customer segments. Delivered interactive KPI tracking and performance insights to support data-driven business decisions and improve operational efficiency.
